@@ -65,3 +65,7 @@ local constants of representations, so these classical results are inputs:
 
 Check: `python3 scripts/make_surface.py --check && python3 scripts/make_solution.py --check`, then
 `lake exe cache get && lake build && lake comparator`.
+
+## License
+
+Released under the Apache 2.0 license; see [`LICENSE`](LICENSE).
