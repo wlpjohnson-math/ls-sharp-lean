@@ -596,7 +596,7 @@ theorem theorem_c {W : WeilGroupData.{u}} {F : LocalField.{u}} {geometric : Bool
     ∀ c : ℝ, c < 1 → ¬DepthConverse 2 F D ψ (fun d ↦ c * d) := by
   sorry
 
-/-- **Theorem D.** In the setting of §3 with `n = 2k + 1 ≥ 3` and `b ≠ 0`, the pair
+/-- **Theorem D.** In the setting of §4 with `n = 2k + 1 ≥ 3` and `b ≠ 0`, the pair
 `R_b, R_{-b}`: every tame twist `τ = Ind χ` with `[K:F] = e(K/F) = k` and `d(χ) = 1` is irreducible
 of dimension `k` and depth `2/(n-1)`, and the quotient of local constants is `sepQuotient`; some
 such twist separates; and every irreducible `τ` of dimension `≤ k` that separates has depth
